@@ -1,0 +1,10 @@
+services:
+  codeakhada-postgres:
+    image: postgres:17
+    container_name: codeakhada_db
+    environment:
+      POSTGRES_DB: codeakhada
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres1234
+    ports:
+      - "5432:5432"
