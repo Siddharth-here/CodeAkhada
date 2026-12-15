@@ -13,7 +13,7 @@
     "namespaces": {
       "public": {
         "enum": {
-          "userRole": {
+          "UserRole": {
             "codecId": "pg/text@1",
             "members": [
               {
@@ -83,7 +83,7 @@
                 },
                 "valueSet": {
                   "entityKind": "enum",
-                  "entityName": "userRole",
+                  "entityName": "UserRole",
                   "namespaceId": "public",
                   "plane": "domain"
                 }
@@ -206,7 +206,7 @@
                   "nullable": false,
                   "valueSet": {
                     "entityKind": "valueSet",
-                    "entityName": "userRole",
+                    "entityName": "UserRole",
                     "namespaceId": "public",
                     "plane": "storage"
                   }
@@ -252,7 +252,7 @@
             }
           },
           "valueSet": {
-            "userRole": {
+            "UserRole": {
               "kind": "valueSet",
               "values": [
                 "USER",
@@ -265,7 +265,7 @@
         "kind": "postgres-schema"
       }
     },
-    "storageHash": "e0911431963c06d6c9fdf5635e02f56dbb4c0fd00dabf946b1b7cdeee43cadab"
+    "storageHash": "27b7d832e7d4b5e31823d913a2e9d9859629e9066db2e0b9d3dcaa66afa2ca7e"
   },
   "execution": {
     "executionHash": "4eaa723c3cd39f5a6db389ad53718fa17434391ecf47fbf7118520f6c11cb78d",
