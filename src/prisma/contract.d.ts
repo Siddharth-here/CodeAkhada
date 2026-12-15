@@ -18,7 +18,7 @@ import type {
 } from '@prisma/orm-postgres/contract-types';
 
 export type StorageHash =
-  StorageHashBase<'e0911431963c06d6c9fdf5635e02f56dbb4c0fd00dabf946b1b7cdeee43cadab'>;
+  StorageHashBase<'27b7d832e7d4b5e31823d913a2e9d9859629e9066db2e0b9d3dcaa66afa2ca7e'>;
 export type ExecutionHash =
   ExecutionHashBase<'4eaa723c3cd39f5a6db389ad53718fa17434391ecf47fbf7118520f6c11cb78d'>;
 export type ProfileHash =
@@ -431,7 +431,7 @@ type ContractBase = Omit<
             };
           };
           readonly valueSet: {
-            readonly userRole: {
+            readonly UserRole: {
               readonly kind: 'valueSet';
               readonly values: readonly ['USER', 'ADMIN'];
             };
@@ -518,7 +518,7 @@ type ContractBase = Omit<
           };
         };
         readonly enum: {
-          readonly userRole: {
+          readonly UserRole: {
             readonly codecId: 'pg/text@1';
             readonly members: readonly [
               { readonly name: 'USER'; readonly value: 'USER' },
@@ -527,7 +527,7 @@ type ContractBase = Omit<
           };
         };
         readonly enumMemberTypes?: {
-          readonly userRole: readonly [
+          readonly UserRole: readonly [
             { readonly name: 'USER'; readonly value: 'USER' },
             { readonly name: 'ADMIN'; readonly value: 'ADMIN' },
           ];

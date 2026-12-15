@@ -1,6 +1,6 @@
 // use prisma-8
 
-enum userRole {
+enum UserRole {
   USER
   ADMIN
 }
@@ -10,7 +10,7 @@ model User {
   clerkId   String   @unique
   username  String?  @unique
   email     String   @unique
-  role      userRole @default(USER)
+  role      UserRole @default(USER)
 
   firstName String?
   lastName  String?

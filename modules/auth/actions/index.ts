@@ -1,7 +1,7 @@
 "use server"
 import { db } from "@/src/prisma/db";
 import { currentUser } from "@clerk/nextjs/server";
-import { id } from "date-fns/locale";
+
 
 export const onBoardUser = async () => {
     try {
